@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FranConnect Brand Guidelines</title>
+  <meta name="description" content="FranConnect Brand Guidelines — Visual Identity 2026. Logo, color, typography and iconography standards.">
+  <meta name="theme-color" content="#021A38">
+  <link rel="icon" type="image/svg+xml" href="assets/logos/franconnect-mark.svg">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Branded intro -->
+  <div id="loader" aria-hidden="true">
+    <div class="ld-inner">
+      <div id="ld-logo" class="ld-logo"></div>
+      <span class="ld-bar"><i></i></span>
+      <p class="ld-cap">Brand Guidelines</p>
+    </div>
+  </div>
+
+  <div id="app" class="app" data-kind="cover">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar" aria-label="Brand guidelines navigation">
+      <div class="sb-head">
+        <a href="#/" class="sb-brand" aria-label="FranConnect Brand Guidelines — cover">
+          <span id="sb-logo" class="sb-logo"></span><span id="sb-mark" class="sb-mark"></span>
+        </a>
+        <button class="sb-collapse" id="sb-collapse" aria-expanded="true" aria-controls="sidebar" aria-label="Collapse sidebar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 7-5 5 5 5"/></svg>
+        </button>
+      </div>
+      <p class="sb-label">Brand Guidelines</p>
+      <nav class="sb-nav"><ul id="nav-tree" class="nav-tree"></ul></nav>
+      <div class="sb-foot">
+        <div class="sb-prog" id="sb-prog"><i></i></div>
+        <p><span>Visual Identity / 2026</span><span id="sb-count">01 / 21</span></p>
+      </div>
+    </aside>
+    <div class="scrim" id="scrim"></div>
+
+    <!-- Main -->
+    <main class="main" id="main" tabindex="-1">
+      <div class="topbar" role="region" aria-label="Page toolbar">
+        <button class="tb-btn tb-menu" id="menu-btn" aria-expanded="false" aria-controls="sidebar" aria-label="Open navigation">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+        </button>
+        <p class="crumb" id="crumb" aria-live="polite"></p>
+        <div class="tb-right">
+          <span class="pg-count" id="pg-count" aria-hidden="true"></span>
+          <a class="tb-btn tb-index" href="#/contents" aria-label="Back to contents"><span class="nv-grid"><i></i><i></i><i></i><i></i></span><span class="tb-label">Index</span></a>
+          <button class="tb-btn" id="tb-prev" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg><span class="tb-label">Previous</span></button>
+          <button class="tb-btn" id="tb-next" aria-label="Next"><span class="tb-label">Next</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+        </div>
+        <div class="read-prog" id="read-prog" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+      </div>
+      <div id="view" class="view"></div>
+    </main>
+  </div>
+
+  <dialog id="lightbox" class="lightbox" aria-label="Enlarged view">
+    <button class="lb-close" data-lb-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div id="lb-body" class="lb-body"></div>
+    <p id="lb-cap" class="lb-cap"></p>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="nav-hint" class="nav-hint" role="status" hidden></div>
+
+  <noscript><p style="padding:2rem;font-family:sans-serif">This brand guidelines site requires JavaScript.</p></noscript>
+
+  <script src="assets/js/brand-assets.js"></script>
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/sections.js"></script>
+  <script src="assets/js/checker-samples.js"></script>
+  <script src="assets/js/checker.js"></script>
+  <script src="assets/js/checker-docs.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
