@@ -130,6 +130,7 @@
       main.scrollTop = 0;
       const h = $('h1', view); if (h && r.section) h.id = `h-${r.section.id}`;
       bindPage(r);
+      fitPage(r); fitSoon();
       requestAnimationFrame(() => requestAnimationFrame(() => {
         $('.screen', view).classList.add('is-in');
         observe();
@@ -146,6 +147,34 @@
       setTimeout(swap, 260);
     } else swap();
   }
+
+  /* Fit single-screen sections: shrink slightly instead of scrolling a little */
+  const FIT_MIN = 0.78;
+  let fitR = null;
+  function fitPage(r) {
+    if (r) fitR = r;
+    const wrap = $('.screen .wrap', view);
+    if (!wrap) return;
+    wrap.style.zoom = '';
+    const k = fitR && fitR.section ? `${fitR.chapter.id}/${fitR.section.id}` : '';
+    if (k === 'checker/check' || innerWidth < 961 || innerHeight < 560 || !('zoom' in wrap.style)) return;
+    let z = 1;
+    for (let n = 0; n < 5; n++) {
+      const over = main.scrollHeight - main.clientHeight;
+      if (over <= 2) break;
+      const h = wrap.getBoundingClientRect().height;
+      z = Math.max(FIT_MIN, z * ((h - over) / h) - 0.003);
+      wrap.style.zoom = z.toFixed(3);
+      if (z === FIT_MIN) break;
+    }
+    if (main.scrollHeight - main.clientHeight > 2) wrap.style.zoom = '';
+  }
+  function fitSoon() {
+    $$('.screen img', view).forEach((im) => { if (!im.complete) im.addEventListener('load', () => fitPage(), { once: true }); });
+  }
+  let fitT;
+  window.addEventListener('resize', () => { clearTimeout(fitT); fitT = setTimeout(() => fitPage(), 150); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => fitPage());
 
   /* Reveal on scroll (within the main scroller) */
   function observe() {

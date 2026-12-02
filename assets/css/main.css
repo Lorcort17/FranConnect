@@ -1105,3 +1105,16 @@ button.ck-where:hover, button.ck-where.on { background: var(--navy); border-colo
   .ck-drop > div { min-width: 0; width: 100%; }
   .ck-drop-ico { width: 40px; height: 40px; }
 }
+
+/* Compact desktop rhythm: single-screen sections fit without scrolling */
+@media (min-width: 961px) {
+  .wrap { padding-top: clamp(20px, 2.4vw, 40px); padding-bottom: clamp(36px, 4vw, 64px); }
+  .sec-head { margin-bottom: clamp(24px, 2.8vw, 44px); }
+  .sec-title { font-size: clamp(1.8rem, 2.6vw, 2.75rem); }
+  .lead { margin-top: clamp(14px, 1.5vw, 22px); font-size: clamp(1rem, 1.1vw, 1.18rem); line-height: 1.5; max-width: 80ch; }
+  .howto { margin-top: 1rem; }
+}
+
+/* Cover: keyboard / swipe hint readable over any background */
+.cover-nav { width: fit-content; padding: .45rem .9rem .45rem .5rem; border-radius: 999px; background: rgba(255, 255, 255, .92); color: var(--ink); font-weight: 500; box-shadow: 0 6px 22px -10px rgba(2, 26, 56, .45); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); position: relative; z-index: 3; }
+.cover-nav kbd { border-color: #C9D2DA; }
