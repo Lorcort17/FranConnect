@@ -329,7 +329,11 @@
         const p = P[i];
         $$('.pair').forEach((x, j) => x.setAttribute('aria-pressed', String(j === i)));
         const fgA = p.single ? p.fg : '#FFFFFF';
-        a.style.cssText = `--bg:${p.a};--fg:${fgA}`; $('.pp-ratio', a).textContent = `${p.single ? 'Orange on Navy' : 'White on ' + p.name.split(' +')[0]} — ${ratio(fgA, p.a)}`;
+        /* Accent headlines on dark: body copy stays white for comfortable reading */
+        a.style.cssText = `--bg:${p.a};--fg:${fgA}${p.single ? ';--body:#FFFFFF' : ''}`;
+        $('.pp-ratio', a).textContent = p.single
+          ? `Headline: Orange on Navy — ${ratio(fgA, p.a)}  ·  Body: White on Navy — ${ratio('#FFFFFF', p.a)}`
+          : `White on ${p.name.split(' +')[0]} — ${ratio(fgA, p.a)}`;
         b.hidden = !!p.single;
         if (!p.single) { b.style.cssText = `--bg:${p.b};--fg:${p.fg}`; $('.pp-ratio', b).textContent = `${p.name.split(' +')[0]} on White — ${ratio(p.fg, p.b)}`; }
         $('#pp-stage').classList.toggle('single', !!p.single);

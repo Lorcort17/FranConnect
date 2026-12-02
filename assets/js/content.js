@@ -192,7 +192,7 @@ FC.pairings = {
     { name: 'Blue + White', a: '#17669B', b: '#FFFFFF', fg: '#17669B', text: 'Balanced contrast for clean open compositions.' },
     /* Named "Light Gray" in the source, but rendered with Gray #717171. */
     { name: 'Light Gray + White', a: '#717171', b: '#FFFFFF', fg: '#717171', text: 'Soft contrast for neutral, structured layouts.' },
-    { name: 'Orange + Navy', a: '#021A38', b: '#021A38', fg: '#FF7F0B', single: true, text: 'High-impact contrast that reinforces the core palette.' },
+    { name: 'Orange + Navy', a: '#021A38', b: '#021A38', fg: '#FF7F0B', single: true, text: 'High-impact contrast for headlines; keep body copy white.' },
     { name: 'Red Berry + White', a: '#AC3446', b: '#FFFFFF', fg: '#AC3446', text: 'Supporting contrast for emphasis without competing with core colors.' }
   ],
   graphic: [
