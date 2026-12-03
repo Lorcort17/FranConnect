@@ -92,7 +92,7 @@
     pb.toggleAttribute('disabled', !prev); nb.toggleAttribute('disabled', !next);
     pb.setAttribute('aria-label', prev ? `Previous: ${prev.title}` : 'Previous');
     nb.setAttribute('aria-label', next ? `Next: ${next.title}` : 'Next');
-    document.title = `${r.kind === 'cover' ? '' : r.title + ' — '}FranConnect Brand Guidelines`;
+    document.title = `${r.kind === 'cover' ? '' : r.title + ' — '}FC Brandbook Guideline`;
   }
   function pager(i) {
     const prev = routes[i - 1], next = routes[i + 1];

@@ -192,7 +192,7 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .sec-title { font-size: clamp(2rem, 3.5vw, 3.5rem); font-weight: 700; line-height: 1.1; letter-spacing: -.01em; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .5em; }
 .sec-num { color: var(--ink); }
 .sec-name { position: relative; padding-bottom: .34em; }
-.sec-name::after { content: ''; position: absolute; left: 1.1em; bottom: 0; width: min(4.6em, calc(100% - 1.1em)); height: .16em; min-height: 5px; border-radius: 4px; background: var(--accent); transform-origin: left; }
+.sec-name::after { content: ''; position: absolute; right: 0; bottom: 0; width: min(4.6em, calc(100% - 1.1em)); height: .12em; min-height: 4px; border-radius: 4px; background: var(--accent); transform-origin: left; }
 .lead { margin-top: clamp(20px, 2.6vw, 40px); font-size: clamp(1.05rem, 1.35vw, 1.4rem); line-height: 1.55; max-width: 64ch; color: var(--ink); }
 
 .tab-head { display: flex; align-items: flex-end; gap: 1rem; background: linear-gradient(var(--wash), var(--wash)) bottom / 100% calc(100% - 6px) no-repeat; border-radius: var(--r) var(--r) 0 0; }
